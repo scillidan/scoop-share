@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_gcide",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_gcide/releases/download/0.54/gcide-0.54-sdcv.zip",
-    "hash": "77243db3b5e4d99f27a684293d5c3127bdfb00294a57d5a14d4f1f8c2797caaf",
+    "hash": "5ff8b5b63247ee0597d7a440476feb3ffbfcfe33ddd814444e68f0bcce313592",
     "suggest": {
         "sdcv": "pile/sdcv"
     },

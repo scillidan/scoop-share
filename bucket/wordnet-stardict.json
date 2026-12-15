@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_wordnet",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_wordnet/releases/download/3.1/wordnet-3.1-stardict.zip",
-    "hash": "b60ef5e088016a61714a11768673917e80dea110aadc46737e42e4a7a2fed73d",
+    "hash": "11710a57f9b2fa34fcc299186fdeba4958c2bdfe652d5f5afd885a7a431df739",
     "suggest": {
         "goldendict": "extras/goldendict"
     },

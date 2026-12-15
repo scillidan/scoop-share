@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_etymonline",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_etymonline/releases/download/w46133/etymonline-w46133-sdcv.zip",
-    "hash": "de601835fad56d403faacc0e149ac7605c7cf2a08514681abb50550574959853",
+    "hash": "381deda20d6fadaad44fb1cd812a1eb2c798203974f0132efb18f2b095d44a19",
     "suggest": {
         "sdcv": "pile/sdcv"
     },

@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_wordnet",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_wordnet/releases/download/3.1/wordnet-3.1-sdcv.zip",
-    "hash": "99d06405c7df091e530dcbe18e8e0a0b595b7bd7abd820188e96acbcaf787d6b",
+    "hash": "34110b6d77e9c1a224baf5ccee0c60071daf444f4f3bc569f8c744eb42407410",
     "suggest": {
         "sdcv": "pile/sdcv"
     },
