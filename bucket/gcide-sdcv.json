@@ -17,7 +17,7 @@
         "$dataDir = [IO.Path]::GetFullPath($dataDir.Trim())",
         "$dicDir = Join-Path $dir 'dic'",
         "$null = New-Item -ItemType Directory -Force -Path $dicDir",
-        "Get-ChildItem -Path $dir -File | Where-Object { $_.Extension -in '.ifo','.idx','.dict','.dz','.syn' } | Move-Item -Destination $dicDir -Force",
+        "Get-ChildItem -Path $dir -File -Recurse | Where-Object { $_.Extension -in '.ifo','.idx','.dict','.dz','.syn' } | Move-Item -Destination $dicDir -Force",
         "$target = Join-Path (Join-Path $dataDir 'dic') $app",
         "$null = New-Item -ItemType Directory -Force -Path (Split-Path $target)",
         "$link = Get-Item -LiteralPath $target -Force -ErrorAction SilentlyContinue",
