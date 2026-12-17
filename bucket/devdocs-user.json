@@ -1,0 +1,25 @@
+{
+    "version": "20260203",
+    "description": "DevDocs documentation files used by individual users.",
+    "homepage": "https://github.com/scillidan/file_devdocs",
+    "license": "MIT",
+    "url": "https://github.com/scillidan/file_devdocs/releases/download/20260203/devdocs-user-html.zip",
+    "hash": "94252b735ac0be1c13ecb16c4c8941e0e713c385a939567ac89dc01c3ec54aad",
+    "notes": "If DEVDOCS_DOCS_DIR is set (User/Machine recommended), the extracted docs folder is junctioned into DEVDOCS_DOCS_DIR (Scoop metadata files remain visible there); otherwise no link is created.",
+    "post_install": [
+        "$dataDir = $env:DEVDOCS_DOCS_DIR",
+        "if (-not $dataDir) { $dataDir = [Environment]::GetEnvironmentVariable('DEVDOCS_DOCS_DIR', 'User') }",
+        "if (-not $dataDir) { $dataDir = [Environment]::GetEnvironmentVariable('DEVDOCS_DOCS_DIR', 'Machine') }",
+        "if ($dataDir) { $pages = [IO.Path]::GetFullPath((Join-Path $dir '_docs')).TrimEnd('\\'); if (-not (Test-Path -LiteralPath $pages)) { $null = New-Item -ItemType Directory -Path $pages; @(Get-ChildItem -LiteralPath $dir -Force) | Where-Object { $_.Name -ne '_docs' -and $_.Name -ne 'scoop-install.json' -and $_.Name -ne 'scoop-manifest.json' } | ForEach-Object { Move-Item -LiteralPath $_.FullName -Destination $pages } }; $dataDir = [IO.Path]::GetFullPath($dataDir.Trim()); $link = Get-Item -LiteralPath $dataDir -Force -ErrorAction SilentlyContinue; if (-not $link) { $null = New-Item -ItemType Directory -Force -Path (Split-Path $dataDir); $null = New-Item -ItemType Junction -Path $dataDir -Target $pages } elseif ($link.LinkType -eq 'Junction') { if (\"$($link.Target)\".TrimEnd('\\') -ne $pages) { $link.Delete(); $null = New-Item -ItemType Junction -Path $dataDir -Target $pages } } else { throw ('DEVDOCS_DOCS_DIR exists and is not a junction: ' + $dataDir) } }"
+    ],
+    "post_uninstall": [
+        "$dataDir = $env:DEVDOCS_DOCS_DIR",
+        "if (-not $dataDir) { $dataDir = [Environment]::GetEnvironmentVariable('DEVDOCS_DOCS_DIR', 'User') }",
+        "if (-not $dataDir) { $dataDir = [Environment]::GetEnvironmentVariable('DEVDOCS_DOCS_DIR', 'Machine') }",
+        "if ($dataDir) { $dataDir = [IO.Path]::GetFullPath($dataDir.Trim()); $pages = [IO.Path]::GetFullPath((Join-Path $dir '_docs')).TrimEnd('\\'); $link = Get-Item -LiteralPath $dataDir -Force -ErrorAction SilentlyContinue; if ($link -and $link.LinkType -eq 'Junction' -and \"$($link.Target)\".TrimEnd('\\') -eq $pages) { $link.Delete() } }"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/scillidan/file_devdocs/releases/download/$version/devdocs-user-html.zip"
+    }
+}
