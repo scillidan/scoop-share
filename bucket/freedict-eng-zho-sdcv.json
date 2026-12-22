@@ -1,10 +1,10 @@
 {
-    "version": "20261126",
+    "version": "20261207",
     "description": "FreeDict dictionary files for sdcv.",
     "homepage": "https://github.com/scillidan/share_freedict",
     "license": "MIT",
-    "url": "https://github.com/scillidan/share_freedict/releases/download/eng-zho-20261126/freedict-eng-zho-20261126-sdcv.zip",
-    "hash": "f3ad2db5e3e0d56b8edb0747036190b1eae9725b806114b50ec14e012c3009f1",
+    "url": "https://github.com/scillidan/share_freedict/releases/download/eng-zho-20261207/freedict-eng-zho-20261207-sdcv.zip",
+    "hash": "0e91936dab9b5d8d5561de75d4f737a4d56b04d8aaa9ea8791a4aef7e89fa2d7",
     "suggest": {
         "sdcv": "pile/sdcv"
     },
