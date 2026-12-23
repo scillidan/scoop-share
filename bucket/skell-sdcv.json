@@ -1,6 +1,6 @@
 {
     "version": "w20665",
-    "description": "SKELL concordance examples dictionary files for sdcv (built locally from the released HTML Tabfile).",
+    "description": "SKELL concordance examples dictionary files for sdcv.",
     "homepage": "https://github.com/scillidan/share_skell",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_skell/releases/download/w20665/_skell-w20665.txt",
@@ -10,7 +10,7 @@
         "sdcv": "pile/sdcv"
     },
     "notes": [
-        "StarDict files are generated locally from the released HTML Tabfile via html_to_ansi.py and pyglossary.",
+        "StarDict files are generated locally from the Tabfile via html_to_ansi.py and pyglossary.",
         "Dictionaries are linked into %STARDICT_DATA_DIR%\\dic, or %USERPROFILE%\\.stardict\\dic when unset."
     ],
     "post_install": [
