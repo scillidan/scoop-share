@@ -3,7 +3,7 @@
     "description": "SKELL concordance examples dictionary files for sdcv.",
     "homepage": "https://github.com/scillidan/share_skell",
     "license": "MIT",
-    "url": "https://github.com/scillidan/share_skell/releases/download/w20665/_skell-w20665.txt",
+    "url": "https://github.com/scillidan/share_skell/releases/download/w20665/skell-w20665.txt",
     "hash": "c8d4c5cf1ddd6c7e2d3bea36b90b348e84a7d90deedc913cceca33cb4abf05b1",
     "suggest": {
         "python": "versions/python312",
@@ -16,9 +16,9 @@
     "post_install": [
         "$script = Join-Path $dir 'html_to_ansi.py'",
         "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/scillidan/share_skell/refs/heads/main/scripts/html_to_ansi.py' -OutFile $script -UseBasicParsing",
-        "$tab = Get-ChildItem -LiteralPath $dir -Filter '_skell-*.txt' | Select-Object -First 1",
+        "$tab = Get-ChildItem -LiteralPath $dir -Filter 'skell-*.txt' | Select-Object -First 1",
         "if (-not $tab) { throw 'SkELL Tabfile not found' }",
-        "$ver = $tab.BaseName -replace '^_skell-', ''",
+        "$ver = $tab.BaseName -replace '^skell-', ''",
         "$ansiTab = Join-Path $dir 'skell-ansi.tab'",
         "& python $script $tab.FullName $ansiTab",
         "if ($LASTEXITCODE) { throw 'html_to_ansi.py failed' }",
@@ -53,6 +53,6 @@
         "regex": "\"tag_name\":\\s*\"(w\\d+)\""
     },
     "autoupdate": {
-        "url": "https://github.com/scillidan/share_skell/releases/download/$version/_skell-$version.txt"
+        "url": "https://github.com/scillidan/share_skell/releases/download/$version/skell-$version.txt"
     }
 }
