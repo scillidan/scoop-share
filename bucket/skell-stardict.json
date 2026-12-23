@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_skell",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_skell/releases/download/w20665/skell-w20665.txt",
-    "hash": "",
+    "hash": "sha256:c8d4c5cf1ddd6c7e2d3bea36b90b348e84a7d90deedc913cceca33cb4abf05b1",
     "suggest": {
         "python": "versions/python312",
         "goldendict": "extras/goldendict"
