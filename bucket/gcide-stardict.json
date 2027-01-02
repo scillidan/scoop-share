@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_gcide",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_gcide/releases/download/0.54/gcide-0.54-stardict.zip",
-    "hash": "522e0a1b2cfd2d65019d0e32c82ba6d2b40adbdf19c7053a09391243a3b07e38",
+    "hash": "452e23f42d94ac2922092bbdb62727a994bf5722a452755343ba946954f080b0",
     "suggest": {
         "goldendict": "extras/goldendict"
     },

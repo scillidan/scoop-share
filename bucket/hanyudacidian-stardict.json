@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_hanyudacidian",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_hanyudacidian/releases/download/2.0/hanyudacidian-2.0-stardict.zip",
-    "hash": "32f29a9e006f263bf8b88d556fd24188c3b14d836e8e158db26a4232b3bbeb62",
+    "hash": "43b9e8149b8293912f7ff4fcdacc5699092833475d9bd448345baa74ebfe48ad",
     "suggest": {
         "goldendict": "extras/goldendict"
     },

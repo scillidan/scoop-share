@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_etymonline",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_etymonline/releases/download/w46133/etymonline-w46133-stardict.zip",
-    "hash": "56e679e54b9e840499e0a026648cf19378c8d60a5dc0417738da8c69eea65342",
+    "hash": "095ab6b85315771ea6734a799a3eaa57e0f58455827ba69b4e8c43cb6e2c2b8b",
     "suggest": {
         "goldendict": "extras/goldendict"
     },
