@@ -4,7 +4,7 @@
     "homepage": "https://github.com/scillidan/share_freedict",
     "license": "MIT",
     "url": "https://github.com/scillidan/share_freedict/releases/download/eng-zho-20261207/freedict-eng-zho-20261207-stardict.zip",
-    "hash": "abf7b16bceac5b92e578fb13b1d5a7c273f7bd3531dc79a2270f04ab3ca2dbe4",
+    "hash": "614fd94b54c23563b1ae03f9619bfe63891bab3a35065622a3e4dd2bbccbcc5a",
     "suggest": {
         "goldendict": "extras/goldendict"
     },
